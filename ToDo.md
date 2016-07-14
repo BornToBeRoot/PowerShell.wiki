@@ -9,7 +9,7 @@
 
 * Clear-ARPCache
 * Test-TCPPort
-* Get-IPv4FromDNS
+* Get-IPv4FromDNS (DNS Entrys)
 
 ### Add Script:
 
