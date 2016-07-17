@@ -4,7 +4,7 @@
 
 * 
 
-### Add Scripts/Functions:
+### Add Script/Function:
 
 * Clear-ARPCache
 * Test-TCPPort
