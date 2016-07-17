@@ -2,9 +2,6 @@
 
 ### Fix:
 
-* Screenshot resize in Module "ManagedCredential" -> Notepad++
-* Screenshot resize in Module "ModernConsole"
-
 ### Add Scripts/Functions:
 
 * Clear-ARPCache
@@ -14,6 +11,10 @@
 ### Add Script:
 
 * Optimize PowerShell
+
+### Add Documentation
+
+* OptimizePowerShellStartup
 
 ### Ideas
 
