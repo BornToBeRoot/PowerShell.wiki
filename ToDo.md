@@ -3,6 +3,7 @@
 ### Fix:
 
 * Rewrite RunspacePool-Template to make it a bit faster.
+* Get-WLANProfile Add Parameter -ComputerName
 
 ### Add Script/Function:
 
