@@ -2,8 +2,6 @@
 
 ### Fix:
 
-* New Screenshot Convert-ROT13
-* Add Screenshot Convert-ROT47
 * Rewrite RunspacePool-Template to make it a bit faster.
 * Get-WLANProfile Add Parameter -ComputerName
 
