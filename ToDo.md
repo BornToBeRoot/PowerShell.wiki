@@ -14,11 +14,7 @@
 
 ### Add Script:
 
-*
-
 ### Add Documentation
-
-* 
 
 ### Ideas
 
