@@ -2,7 +2,7 @@
 
 ### Fix:
 
-* Rewrite RunspacePool-Template to make it a bit faster.
+* Change default ParameterSet New-IPv4NetworkScan
 * Get-WLANProfile Add Parameter -ComputerName
 
 ### Add Script/Function:
