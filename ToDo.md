@@ -18,6 +18,7 @@
 
 ### Ideas
 
+* Get-LastBootTime
 * Set-NetworkInterface
 * New-IPv6Subnet
 * Split-IPv6Subnet
