@@ -2,7 +2,7 @@
 
 ### Fix:
 
-* 
+* PSCredential not found on PowerShell Version lower than 4.0 -> Replace with System.Management.Automation.PSCredential
 * Get-WLANProfile Add Parameter -ComputerName
 
 ### Add Script/Function:
