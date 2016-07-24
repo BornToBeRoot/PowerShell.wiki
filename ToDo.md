@@ -2,7 +2,7 @@
 
 ### Fix:
 
-* Change default ParameterSet New-IPv4NetworkScan
+* 
 * Get-WLANProfile Add Parameter -ComputerName
 
 ### Add Script/Function:
