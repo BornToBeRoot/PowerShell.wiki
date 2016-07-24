@@ -13,6 +13,7 @@
 * Convert-MACAddress ?!
 
 ### Add Script:
+* WinRM set trustet hosts
 
 ### Add Documentation
 
