@@ -2,7 +2,6 @@
 
 ### Fix:
 
-* Get-MACAddress Add Vendor to Result 
 * Get-MACAddress Add Parameter -UseComputer
 * Get-WLANProfile Add Parameter -ComputerName
 * -Verbose more Output --> Update-StringInFiles.ps1 / Search-StringInFiles.ps1
