@@ -2,7 +2,6 @@
 
 ### Fix:
 
-* Documentation update for Get-MACAddress
 * -Verbose more Output --> Update-StringInFiles.ps1 / Search-StringInFiles.ps1
 
 ### Add Script/Function:
