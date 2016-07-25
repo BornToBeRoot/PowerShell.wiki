@@ -2,8 +2,7 @@
 
 ### Fix:
 
-* Get-MACAddress Add Parameter -UseComputer
-* Get-WLANProfile Add Parameter -ComputerName
+* Documentation update for Get-MACAddress
 * -Verbose more Output --> Update-StringInFiles.ps1 / Search-StringInFiles.ps1
 
 ### Add Script/Function:
