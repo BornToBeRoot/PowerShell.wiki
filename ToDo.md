@@ -3,8 +3,9 @@
 ### Fix:
 
 * Get-MACAddress Add Vendor to Result 
-* PSCredential not found on PowerShell Version lower than 4.0 -> Replace with System.Management.Automation.PSCredential
+* Get-MACAddress Add Parameter -UseComputer
 * Get-WLANProfile Add Parameter -ComputerName
+* -Verbose more Output --> Update-StringInFiles.ps1 / Search-StringInFiles.ps1
 
 ### Add Script/Function:
 
