@@ -2,7 +2,6 @@
 
 ### Fix:
 
-* IsPresent
 * -Verbose more Output --> Update-StringInFiles.ps1 / Search-StringInFiles.ps1
 
 ### Add Script/Function:
