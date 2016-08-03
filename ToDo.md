@@ -2,11 +2,8 @@
 
 ### Fix:
 
-* -Verbose more Output --> Update-StringInFiles.ps1 / Search-StringInFiles.ps1
-
 ### Add Script/Function:
 
-* Clear-ARPCache
 * Test-TCPPort
 * Get-IPv4FromDNS (DNS Entrys)
 * Convert-MACAddress ?!
