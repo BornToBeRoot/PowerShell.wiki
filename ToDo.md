@@ -5,8 +5,9 @@
 * Fix choice 
 * New Screenshots for ROT13 / ROT47
 
-### Add Script/Function:
+### Add Function:
 
+* Get-MACVendor
 * Test-TCPPort
 * Get-IPv4FromDNS (DNS Entrys)
 * Convert-MACAddress ?!
