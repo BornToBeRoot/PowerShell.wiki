@@ -3,6 +3,7 @@
 ### Fix:
 
 * Fix choice 
+* New Screenshots for ROT13 / ROT47
 
 ### Add Script/Function:
 
