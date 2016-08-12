@@ -2,12 +2,9 @@
 
 ### Fix:
 
-* Fix choice 
-
 ### Add Function:
 
 * Convert-BASE64
-* Get-MACVendor
 * Test-TCPPort
 * Get-IPv4FromDNS (DNS Entrys)
 * Convert-MACAddress ?!
