@@ -3,7 +3,6 @@
 ### Fix:
 
 * Fix choice 
-* New Screenshots for ROT13 / ROT47 / Get-MACAddress
 
 ### Add Function:
 
