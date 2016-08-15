@@ -4,13 +4,16 @@
 
 ### Add Function:
 
-* Convert-BASE64
+* Remove-InstalledSoftware
+* ConvertTo-BASE64
+* ConvertFrom-BASE64
 * Test-TCPPort
 * Get-IPv4FromDNS (DNS Entrys)
 * Convert-MACAddress ?!
 
 ### Add Script:
-* WinRM set trustet hosts
+
+* WinRM set trustet hosts / EnablePSRemoting
 
 ### Add Documentation
 
