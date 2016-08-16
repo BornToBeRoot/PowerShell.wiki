@@ -4,6 +4,7 @@
 
 ### Add Function:
 
+* Set/Edit trustedHosts
 * Remove-InstalledSoftware
 * ConvertTo-BASE64
 * ConvertFrom-BASE64
