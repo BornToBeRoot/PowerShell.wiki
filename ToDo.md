@@ -1,7 +1,5 @@
 ### Fix:
 
-* New Screenshot --> Get-RandomPIN, Get-RandomPassword
-
 ### Add Function:
 
 * Set/Edit trustedHosts
