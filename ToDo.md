@@ -1,7 +1,6 @@
 ### Fix:
 
 * Fix error while formatting bytes in Test-IsFileBinary if not enough bytes available
-* Screenshot: Update-StringInFile
 * Nagio_Plugins --> Windows_NRPE --> check_rds_device_cals --> Replace Get-WmiObject with Get-CimInstance
 
 ```
