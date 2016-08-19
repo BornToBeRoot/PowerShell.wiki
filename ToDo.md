@@ -1,5 +1,7 @@
 ### Fix:
 
+* Screenshot: Update-StringInFile
+
 ### Add Function:
 
 * Set/Edit trustedHosts
