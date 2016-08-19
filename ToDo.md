@@ -1,5 +1,11 @@
 ### Fix:
 
+* Fix Credential Parameter
+```
+[System.Management.Automation.PSCredential]
+[System.Management.Automation.Credential()]
+```
+* Fix error while formatting bytes in Test-IsFileBinary if not enough bytes available
 * Screenshot: Update-StringInFile
 * Screenshot: Get-ConsoleColor
 
