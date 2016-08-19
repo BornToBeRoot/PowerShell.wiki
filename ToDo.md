@@ -1,6 +1,7 @@
 ### Fix:
 
 * Screenshot: Update-StringInFile
+* Screenshot: Get-ConsoleColor
 
 ### Add Function:
 
