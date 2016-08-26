@@ -1,16 +1,9 @@
 ### Fix:
 
-* Nagio_Plugins --> Windows_NRPE --> check_rds_device_cals --> Replace Get-WmiObject with Get-CimInstance
-
-```
-Get-WmiObject -Class Win32_TSLicenseKeyPack -ComputerName $ComputerName -ErrorAction Stop
-```
-
 ### Add Function:
 
 * Set/Edit trustedHosts
 * Remove-InstalledSoftware
-* ConvertTo-BASE64
 * ConvertFrom-BASE64
 * Test-TCPPort
 * Get-IPv4FromDNS (DNS Entrys)
