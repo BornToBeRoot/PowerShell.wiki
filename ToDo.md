@@ -4,7 +4,6 @@
 
 * Set/Edit trustedHosts
 * Remove-InstalledSoftware
-* ConvertFrom-BASE64
 * Test-TCPPort
 * Get-IPv4FromDNS (DNS Entrys)
 * Convert-MACAddress ?!
