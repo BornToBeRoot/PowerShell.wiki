@@ -2,6 +2,7 @@
 
 ### Add Function:
 
+* Get-WLANNetwork
 * Set/Edit trustedHosts
 * Remove-InstalledSoftware
 * Test-TCPPort
