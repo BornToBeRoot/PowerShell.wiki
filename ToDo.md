@@ -2,12 +2,12 @@
 
 ### Add Function:
 
+* Remove-TrustedHost
+* Convert-MACAddress
 * Get-WLANNetwork
-* Set/Edit trustedHosts
 * Remove-InstalledSoftware
 * Test-TCPPort
 * Get-IPv4FromDNS (DNS Entrys)
-* Convert-MACAddress ?!
 
 ### Add Script:
 
