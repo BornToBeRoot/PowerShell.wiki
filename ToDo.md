@@ -2,7 +2,6 @@
 
 ### Add Function:
 
-* Remove-TrustedHost
 * Convert-MACAddress
 * Get-WLANNetwork
 * Remove-InstalledSoftware
