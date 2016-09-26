@@ -16,6 +16,8 @@
 
 ### Add Documentation
 
+* Screenshot for "Set-TrustedHost"
+
 ### Ideas
 
 * Set-NetworkInterface
