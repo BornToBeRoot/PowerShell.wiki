@@ -4,9 +4,13 @@
 
 ### Add Function:
 
+SyncFolder
+
 ### Add Script:
 
 ### Add Documentation:
+
+SyncFolder
 
 ### Ideas:
 
